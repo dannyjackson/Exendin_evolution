@@ -48,7 +48,7 @@ far from its orthologs' is the symptom to chase.
 
 ## Set up environment
 ```
-sinteractive --cpus-per-task=8 --mem=16g --time=4:00:00
+sinteractive
 
 source myconda
 mamba activate exendin_env
